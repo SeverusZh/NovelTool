@@ -1,0 +1,27 @@
+# 依赖与构建
+node_modules/
+dist/
+dist-ssr/
+*.local
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# 编辑器
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# 用户数据（正文/叙事资产，不入库）
+.novel/
+
+# 本地工具元数据
+.reasonix/
+
+# 内部文档（不推送远程仓库）
+docs/功能需求文档.md
